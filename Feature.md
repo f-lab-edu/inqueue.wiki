@@ -2,19 +2,43 @@
 ## 줄서기 플랫폼
 ### 행사 도메인 CRUD 기능
 ### 고객사 도메인 CRUD 기능
+
+--- 
 ### 사용자 인증 기능
 1. 사용자는 고객사 서버에 인증을 요청한다. 
 2. 고객사는 대기열의 서버에 인증을 요청하며, 대기열은 JWT 토큰을 발급한다.
 3. 고객사는 발급 받은 JWT 토큰을 사용자에게 전달한다.
 
+### Request
+
+```jsx
+Authorization : **ClientId**:(StringToSign를 ClientSecret으로 Hmac 암호화)
+
+{
+	"userId" : "", // 유저 식별자
+	"eventId" : "" // 이벤트 식별자
+}
+```
+
+### Response
+
+```jsx
+{
+    "accessToken" : JWT 토큰
+}
+```
+---
+
+### 사용자 대기열 진입 기능
+
 #### Request
 
 ```
-"clientId" : "", // 고객사 식별자
+"clientId" : String, // 고객사 식별자
 "Authorization" : accessToken, // 접속 클라이언트의 식별자
 
 {
-	"eventId" : "" // 이벤트 식별자 //uri
+	"eventId" : String // 이벤트 식별자 //uri
 }
 ```
 
@@ -29,7 +53,9 @@
 	}
 }
 ```
-### 사용자 대기열 진입 기능
+
+--- 
+
 ### 사용자 대기열 조회 기능
 ### 고객사 작업열 검증 조회 기능 
 ### 고객사 작업 종료 기능
