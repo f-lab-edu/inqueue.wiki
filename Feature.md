@@ -118,11 +118,6 @@ Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
 	}
 }
 ```
-
---- 
-
-### 사용자 대기열 조회 기능
-
 --- 
 
 ### 작업열 검증 기능
@@ -212,8 +207,5 @@ Hmac
 
 ## 비실물 이커머스
 
---- 
-
-## 비실물 이커머스
 
 
