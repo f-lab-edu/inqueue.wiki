@@ -9,7 +9,7 @@
 2. 고객사는 대기열의 서버에 인증을 요청하며, 대기열은 JWT 토큰을 발급한다.
 3. 고객사는 발급 받은 JWT 토큰을 사용자에게 전달한다.
 
-### Request
+#### Request
 
 ```
 Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
@@ -20,7 +20,7 @@ Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
 }
 ```
 
-### Response
+#### Response
 
 ```
 {
