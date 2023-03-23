@@ -37,7 +37,7 @@
 
 #### Request
 
-```
+```javascript
 Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 
 {
@@ -48,7 +48,7 @@ Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 
 #### Response
 
-```
+```javascript
 {
     "accessToken" : JWT 토큰
 }
@@ -64,7 +64,7 @@ Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 
 #### Request
 
-```
+```javascript
 clientId : String, // 고객사 식별자
 Authorization : AccessToken // 대기열 진입 토큰
 
@@ -75,7 +75,7 @@ Authorization : AccessToken // 대기열 진입 토큰
 
 #### Response
 
-```
+```javascript
 {
 	"status" : Enum( WAIT , ENTER ), // 고객의 현재 상태
 	"expectedInfo" : {  // 대기 정보
@@ -98,7 +98,7 @@ Authorization : AccessToken // 대기열 진입 토큰
 
 #### Request
 
-```
+```javascript
 clientId : String // 고객사 식별자
 Authorization : AccessToken // 대기열 진입 토큰
 
@@ -109,7 +109,7 @@ Authorization : AccessToken // 대기열 진입 토큰
 
 #### Response
 
-```
+```javascript
 {
 	"status" : Enum( WAIT , ENTER ), // 사용자의 현재 상태
 	"expectedInfo" : {  // 대기 정보
