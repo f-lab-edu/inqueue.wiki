@@ -11,8 +11,8 @@
 
 ### Request
 
-```jsx
-Authorization : **ClientId**:(StringToSign를 ClientSecret으로 Hmac 암호화)
+```
+Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
 
 {
 	"userId" : "", // 유저 식별자
@@ -22,7 +22,7 @@ Authorization : **ClientId**:(StringToSign를 ClientSecret으로 Hmac 암호화)
 
 ### Response
 
-```jsx
+```
 {
     "accessToken" : JWT 토큰
 }
