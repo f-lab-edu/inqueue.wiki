@@ -151,7 +151,6 @@ Authorization : AccessToken // 대기열 진입 토큰
 
 ```javascript
 Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
-)
 
 {
     "userId" : String, // 사용자 식별자
@@ -179,7 +178,6 @@ Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 
 ```javascript
 Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
-)
 
 {
     "userId" : String, // 사용자 식별자
