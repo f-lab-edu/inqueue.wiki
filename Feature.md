@@ -30,6 +30,9 @@ Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
 ---
 
 ### 사용자 대기열 진입 기능
+1. 토큰이 대기열에서 발급한것인지 검증
+2. 행사에 맞는 대기열인지 검증
+3. 대기열 진입여부 정보 응답
 
 #### Request
 
