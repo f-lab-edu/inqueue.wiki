@@ -65,7 +65,7 @@ Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 #### Request
 
 ```javascript
-clientId : String, // 고객사 식별자
+clientId : String // 고객사 식별자
 Authorization : AccessToken // 대기열 진입 토큰
 
 {
