@@ -65,8 +65,8 @@ Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
 #### Request
 
 ```
-"clientId" : String, // 고객사 식별자
-"Authorization" : accessToken, // 접속 클라이언트의 식별자
+clientId : String, // 고객사 식별자
+Authorization : accessToken, // 접속 클라이언트의 식별자
 
 {
 	"eventId" : String // 이벤트 식별자 //uri
@@ -99,8 +99,8 @@ Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
 #### Request
 
 ```
-"clientId" : String // 고객사 식별자
-"Authorization" : accessToken // 접속 유저의 식별자
+clientId : String // 고객사 식별자
+Authorization : accessToken // 접속 유저의 식별자
 
 {
 	"eventId" : String // 이벤트 식별자
