@@ -2,6 +2,8 @@
 
 ## 줄서기 플랫폼 (Inqeueu)
 
+[ 용어사전 바로가기 ](https://github.com/f-lab-edu/inqueue/wiki/DevDictionary)
+
 고객사 클라이언트는 USER 라고 칭한다.   
 고객사 서버는 CLIENT 라고 칭한다.
 
