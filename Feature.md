@@ -116,10 +116,63 @@ Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
 
 
 ### 사용자 대기열 조회 기능
-### 고객사 작업열 검증 조회 기능 
-### 고객사 작업 종료 기능
+
+### 작업열 검증 기능
+- server side
+- 고객사 서버에서 작업을 시작 전 호출한다.
+- 해당 사용자가 작업열에 있는지를 검증한다.
+
+#### Request
+```javascript
+Authorization : ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)
+
+{
+  "userId" : String, // 사용자 식별자
+  "eventId" : String // 이벤트 식별자
+}
+```
+#### Response
+- HTTP Status 로 표시
+> 200 : 작업열에 사용자가 있을 때 <br/>
+> 401 : 인증이 실패했을 때 <br/>
+> 403 : 작업열에 사용자가 없을 때 <br/>
+
+
+### 작업 종료 기능
+- server side
+- 작업이 완료된 후 호출한다.
+- 작업열에서 해당 사용자를 제거한다.
+
+#### Request
+```javascript
+Authorization : ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)
+
+{
+  "userId" : String, // 사용자 식별자
+  "eventId" : String // 이벤트 식별자
+}
+```
+
+#### Response
+- HTTP Status 로 표시
+> 200 : 작업열에서 사용자 제거 성공 <br/>
+> 401 : 인증이 실패했을 때 <br/>
+> 403 : 작업열에 사용자가 없을 때 <br/>
+
+
 ### 대기열 -> 작업열 이동 기능
+- scheduler
+- 작업열의 수가 일정 이하 떨어지면 대기열의 사용자를 작업열로 이동
+
+
 ### 대기열 및 작업열 만료시간 체크 기능
+- cache eviction
+- 대기열/작업열의 사용자 만료 시간을 확인하여 고객을 대기열/작업열에서 제거한다.
+- 대기열/작업열의 만료 시간을 다르게 둔다.(ex) 대기열 1분, 작업열 5분)
+
+--- 
+## 비실물 이커머스
+
 
 --- 
 ## 비실물 이커머스
