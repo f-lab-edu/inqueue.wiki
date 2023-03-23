@@ -66,10 +66,10 @@ Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 
 ```
 clientId : String, // 고객사 식별자
-Authorization : accessToken, // 접속 클라이언트의 식별자
+Authorization : AccessToken // 대기열 진입 토큰
 
 {
-	"eventId" : String // 이벤트 식별자 //uri
+	"eventId" : String // 이벤트 식별자
 }
 ```
 
@@ -79,8 +79,8 @@ Authorization : accessToken, // 접속 클라이언트의 식별자
 {
 	"status" : Enum( WAIT , ENTER ), // 고객의 현재 상태
 	"expectedInfo" : {  // 대기 정보
-			time : ISO-8601(hh:mm:ss+09:00), // 남은 시간(기준 시간 명시)
-			order : Int      // 대기 순번
+			"time" : ISO-8601(hh:mm:ss+09:00), // 남은 시간(기준 시간 명시)
+			"order" : Int      // 대기 순번
 	}
 }
 ```
@@ -100,7 +100,7 @@ Authorization : accessToken, // 접속 클라이언트의 식별자
 
 ```
 clientId : String // 고객사 식별자
-Authorization : accessToken // 접속 유저의 식별자
+Authorization : AccessToken // 대기열 진입 토큰
 
 {
 	"eventId" : String // 이벤트 식별자
@@ -111,10 +111,10 @@ Authorization : accessToken // 접속 유저의 식별자
 
 ```
 {
-	"status" : Enum( WAIT , ENTER ), // 고객의 현재 상태
+	"status" : Enum( WAIT , ENTER ), // 사용자의 현재 상태
 	"expectedInfo" : {  // 대기 정보
-			time : ISO-8601(hh:mm:ss+09:00), // 남은 시간(기준 시간 명시)
-			order : Int      // 대기 순번
+			"time" : ISO-8601(hh:mm:ss+09:00), // 남은 시간(기준 시간 명시)
+			"order" : Int      // 대기 순번
 	}
 }
 ```
@@ -133,12 +133,8 @@ Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 )
 
 {
-    "userId"
-:
-    String, // 사용자 식별자
-        "eventId"
-:
-    String // 이벤트 식별자
+    "userId" : String, // 사용자 식별자
+    "eventId" : String // 이벤트 식별자
 }
 ```
 
@@ -165,12 +161,8 @@ Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 )
 
 {
-    "userId"
-:
-    String, // 사용자 식별자
-        "eventId"
-:
-    String // 이벤트 식별자
+    "userId" : String, // 사용자 식별자
+    "eventId" : String // 이벤트 식별자
 }
 ```
 
