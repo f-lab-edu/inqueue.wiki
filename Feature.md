@@ -38,7 +38,7 @@
 #### Request
 
 ```
-Authorization : ClientId :(StringToSign를 ClientSecret으로 Hmac 암호화)
+Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 
 {
 	"userId" : "", // 유저 식별자
@@ -129,10 +129,7 @@ Authorization : accessToken // 접속 유저의 식별자
 #### Request
 
 ```javascript
-Authorization : ClientId:(StringToSign를
-ClientSecret으로
-Hmac
-암호화
+Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 )
 
 {
@@ -164,10 +161,7 @@ Hmac
 #### Request
 
 ```javascript
-Authorization : ClientId:(StringToSign를
-ClientSecret으로
-Hmac
-암호화
+Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 )
 
 {
