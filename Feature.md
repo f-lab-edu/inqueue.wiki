@@ -23,6 +23,7 @@
 행사 도메인
 1. 행사 Sequence
 2. 행사 식별자 (`UUID`, Base31 Encoding)
+2. 고객사 식별자
 3. 행사 이름 (option)
 4. 행사 설명 (option)
 5. 행사 장소 (option)
@@ -62,8 +63,8 @@
 Authorization : "ClientId:(StringToSign를 ClientSecret으로 Hmac 암호화)"
 
 {
-	"userId" : "", // 유저 식별자
-	"eventId" : "" // 이벤트 식별자
+	"userId" : String, // 유저 식별자
+	"eventId" : String // 이벤트 식별자
 }
 ```
 
