@@ -1,4 +1,4 @@
-# 1. 대기열 진입을 위한 토큰 발급
+# 1. 대기열 진입을 위한 토큰 발급 & 인증
 ![issue_jwt_token_for_entering_queue](https://github.com/f-lab-edu/inqueue/assets/33423123/e71acbb7-fc6a-4736-81e1-e99428f2a0dd)
 
 # 2. 대기열 & 작업열
