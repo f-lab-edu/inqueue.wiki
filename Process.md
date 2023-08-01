@@ -1,7 +1,6 @@
 # 1. 대기열 진입 토큰 발급
 ![issue_jwt_token_for_entering_queue](https://github.com/f-lab-edu/inqueue/assets/33423123/e71acbb7-fc6a-4736-81e1-e99428f2a0dd)
 
-
 # 2. 대기열 & 작업열
 ![wait_queue_process](https://github.com/f-lab-edu/inqueue/assets/33423123/7ccea911-4490-448e-a1b7-1cc626d0f751)
 
